@@ -13,8 +13,3 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 - **Videos**: 4 MP4 (with audio) and 3 transparent WebM (VP8 + alpha, Opus audio).
 - **SFX**: `logo.wav`, `phone.wav`, `outro.wav`, generated from code (`sfx-generator.py`), no third-party samples.
 - Docs for brand guidelines, Canva setup and motion rendering.
-
-### Changed (vs. the original delivery zips)
-- `sfx-generator.py` now writes to paths relative to the script instead of a hard-coded absolute path.
-- `package.json`: license set to MIT, added project metadata and per-composition render scripts.
-- Removed the nested `.git` directory from the Remotion source.
