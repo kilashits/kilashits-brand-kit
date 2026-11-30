@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD60A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFD60A" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="132" y="62" width="136" height="300" rx="14"/></clipPath>
+  </defs>
+  <!-- bayangan lantai -->
+  <ellipse cx="200" cy="404" rx="130" ry="18" fill="#FFFFFF" opacity="0.07"/>
+  <g transform="rotate(-4 200 230)">
+    <!-- bodi ponsel -->
+    <rect x="118" y="48" width="164" height="332" rx="26" fill="#0F1226" stroke="#6C70A0" stroke-width="7"/>
+    <rect x="132" y="62" width="136" height="300" rx="14" fill="#1C2040"/>
+    <!-- notch -->
+    <rect x="168" y="62" width="64" height="14" rx="7" fill="#0F1226"/>
+    <rect x="186" y="66" width="28" height="4" rx="2" fill="#5A5E78"/>
+    <!-- bingkai klip -->
+    <rect x="146" y="130" width="108" height="86" rx="8" fill="#2A2F57" stroke="#8C90BC" stroke-width="3"/>
+    <!-- baris teks -->
+    <rect x="146" y="238" width="96" height="7" rx="3.5" fill="#8C90BC" opacity="0.8"/>
+    <rect x="146" y="256" width="78" height="7" rx="3.5" fill="#8C90BC" opacity="0.8"/>
+    <rect x="146" y="282" width="34" height="12" rx="4" fill="#8C90BC" opacity="0.9"/>
+  </g>
+  <!-- berkas cahaya: dari kanan atas menyapu ke bingkai klip -->
+  <path d="M338 0 L392 0 L252 196 L170 148 Z" fill="url(#beam)" opacity="0.95"/>
+  <path d="M170 148 L252 196 L226 250 L196 250 Z" fill="#FFD60A" opacity="0.38"/>
+  <ellipse cx="211" cy="152" rx="44" ry="10" fill="#FFD60A"/>
+  <ellipse cx="211" cy="250" rx="26" ry="8" fill="#FFD60A"/>
+  <!-- tombol play -->
+  <path d="M196 182 L196 214 L224 198 Z" fill="#FFF3B0" stroke="#FFF3B0" stroke-width="6" stroke-linejoin="round"/>
+  <!-- kilau -->
+  <g stroke="#FFD60A" stroke-width="6" stroke-linecap="round">
+    <path d="M58 118 L84 136"/><path d="M48 160 L78 164"/>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "name": "kilashits-motion",
+  "version": "1.0.0",
+  "description": "Kilashits motion pack: logo, phone and outro animations with synthesized sound effects (Remotion 4).",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kilashits/kilashits-brand-kit.git",
+    "directory": "motion/remotion"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@remotion/cli": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.548",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "render:logo": "remotion render LogoDark out/kilashits-logo-motion-latar-gelap.mp4 --codec=h264 --audio-codec=aac",
+    "render:phone": "remotion render PhoneDark out/kilashits-ponsel-motion-latar-gelap.mp4 --codec=h264 --audio-codec=aac",
+    "render:outro-vertical": "remotion render OutroVertical out/kilashits-outro-9x16.mp4 --codec=h264 --audio-codec=aac",
+    "render:outro-wide": "remotion render OutroWide out/kilashits-outro-16x9.mp4 --codec=h264 --audio-codec=aac",
+    "sfx": "python3 sfx-generator.py"
+  },
+  "allowScripts": {
+    "esbuild": false
+  },
+  "author": "Kilashits",
+  "homepage": "https://github.com/kilashits/kilashits-brand-kit#readme"
+}

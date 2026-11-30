@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD60A" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFD60A" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <!-- tiang -->
+  <rect x="26" y="14" width="7" height="110" rx="3" fill="#0F1226"/>
+  <path d="M30 40 L58 40" stroke="#0F1226" stroke-width="6" stroke-linecap="round"/>
+  <!-- berkas -->
+  <path d="M117.6 48 L96 82 L136 212 L276 208 Z" fill="url(#g)"/>
+  <ellipse cx="205" cy="212" rx="72" ry="16" fill="#FFD60A"/>
+  <!-- kepala lampu -->
+  <g transform="rotate(32 82 52)">
+    <rect x="48" y="30" width="62" height="40" rx="10" fill="#0F1226"/>
+    <ellipse cx="110" cy="50" rx="9" ry="20" fill="#FFF3B0" stroke="#FFD60A" stroke-width="4"/>
+  </g>
+</svg>
